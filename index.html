@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zoológico de Guarulhos</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script src="data/animais.js"></script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Zoológico de Guarulhos</h1>
+      <p>Conheça os animais e a infraestrutura do zoológico.</p>
+    </header>
+
+    <main>
+      <section class="info">
+        <h2>Sobre o Zoológico</h2>
+
+        <p>
+          O Zoológico de Guarulhos é um espaço dedicado à preservação da fauna e
+          à educação ambiental, oferecendo aos visitantes contato com diversas
+          espécies de animais.
+        </p>
+
+        <ul>
+          <li>Área de visitação</li>
+          <li>Educação ambiental</li>
+          <li>Espaços arborizados</li>
+          <li>Observação de animais</li>
+        </ul>
+      </section>
+
+      <section class="localizacao">
+        <h2>Localização</h2>
+
+        <p>
+          Rua Dona Glória Pagnoncelli, 344 - Jardim Rosa de França, Guarulhos -
+          SP.
+        </p>
+      </section>
+
+      <section class="animais">
+        <h2>Animais</h2>
+
+        <div class="filtros">
+          <button data-categoria="Todos">Todos</button>
+          <button data-categoria="Aves">Aves</button>
+          <button data-categoria="Mamíferos">Mamíferos</button>
+          <button data-categoria="Répteis">Répteis</button>
+        </div>
+
+        <div id="galeria" class="galeria"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Zoológico de Guarulhos</p>
+    </footer>
+  </body>
+</html>
